@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+<rect width="640" height="300" rx="18" fill="#10263b"/>
+<g font-family="Arial,sans-serif" fill="#f3f7fb" font-weight="600">
+<text x="26" y="45" font-size="31" fill="#f3f7fb">MicroMouse</text>
+<text x="389" y="43" font-size="21" fill="#60e2ca">LOCAL VIEW</text>
+<path d="M28 75H262V270H28Z M28 123H91 M203 75V123H262 M92 270V221H203V270" stroke="#6886a4" stroke-width="8" fill="none"/>
+<path d="M150 139L170 184L150 176L130 184Z" fill="#ffbb70"/>
+<path d="M119 165H71L82 154M71 165L82 176M150 125V92M184 165H230" fill="none" stroke="#60e2ca" stroke-width="4"/>
+<text x="298" y="94" font-size="24" fill="#f3f7fb">Facing up</text>
+<text x="298" y="135" font-size="24" fill="#60e2ca">Left path open</text>
+<text x="298" y="178" font-size="22" fill="#f3f7fb">1   Turn left</text>
+<text x="298" y="215" font-size="22" fill="#f3f7fb">2   Advance if clear</text>
+<text x="298" y="266" font-size="20" fill="#ffbb70">Illustrative trace</text>
+</g>
+</svg>
